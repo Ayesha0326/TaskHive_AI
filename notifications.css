@@ -1,0 +1,124 @@
+body{
+
+background:#081c15;
+
+font-family:Arial,sans-serif;
+
+margin:0;
+
+padding:40px;
+
+}
+
+.notification-container{
+
+width:90%;
+
+max-width:900px;
+
+margin:auto;
+
+}
+
+.notification-container h1{
+
+color:white;
+
+margin-bottom:30px;
+
+}
+
+.notification-card{
+
+background:#1b4332;
+
+padding:20px;
+
+border-radius:15px;
+
+margin-bottom:20px;
+
+color:white;
+
+border-left:6px solid #22c55e;
+
+transition:.3s;
+
+}
+
+.notification-card:hover{
+
+transform:translateY(-4px);
+
+}
+
+.notification-card h3{
+
+margin:0 0 10px;
+
+color:#22c55e;
+
+}
+
+.notification-card small{
+
+color:#b7e4c7;
+
+}
+body{
+    background:#081c15;
+    font-family:Poppins,sans-serif;
+    margin:0;
+}
+
+.notification-container{
+    max-width:800px;
+    margin:40px auto;
+    padding:20px;
+}
+
+.notification-container h1{
+    color:white;
+    margin-bottom:20px;
+}
+
+.notification-card{
+    padding:15px;
+    margin-bottom:15px;
+    border-radius:10px;
+    background:#1b4332;
+    color:white;
+    border-left:5px solid #22c55e;
+}
+
+.notification-card.unread{
+    border-left:5px solid red;
+}
+
+.notification-card.read{
+    opacity:0.8;
+}
+
+.notification-card h3{
+    margin:0 0 8px;
+}
+
+.notification-card p{
+    margin:0 0 8px;
+    color:#ddd;
+}
+
+.notification-card small{
+    color:#aaa;
+}
+
+.notification-card a{
+    display:inline-block;
+    margin-top:10px;
+    color:#22c55e;
+    text-decoration:none;
+}
+
+.notification-card a:hover{
+    text-decoration:underline;
+}

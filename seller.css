@@ -1,0 +1,102 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #081c15;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* MAIN CARD */
+.seller-container {
+    width: 450px;
+    background: #1b4332;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.4);
+}
+
+/* TITLE */
+.seller-container h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #22c55e;
+    font-size: 24px;
+}
+
+/* SUCCESS MESSAGE */
+.success-msg {
+    background: #14532d;
+    color: #22c55e;
+    padding: 10px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    text-align: center;
+    font-size: 14px;
+}
+
+/* INPUTS */
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 12px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    background: #2d6a4f;
+    color: white;
+    font-size: 14px;
+}
+
+input::placeholder,
+textarea::placeholder {
+    color: #cbd5e1;
+}
+
+/* FOCUS EFFECT */
+input:focus,
+select:focus,
+textarea:focus {
+    background: #1f5c3f;
+    border: 1px solid #22c55e;
+}
+
+/* BUTTON */
+button {
+    width: 100%;
+    padding: 12px;
+    background: #22c55e;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #16a34a;
+    transform: scale(1.02);
+}
+
+input[type="file"] {
+    background: transparent;
+    padding: 8px 0;
+}
+
+/* RESPONSIVE */
+@media (max-width: 500px) {
+    .seller-container {
+        width: 90%;
+    }
+}

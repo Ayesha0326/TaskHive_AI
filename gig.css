@@ -1,0 +1,401 @@
+body{
+    margin:0;
+    padding:0;
+    background:#081c15;
+    font-family:'Poppins',sans-serif;
+}
+
+/* ===========================
+   MAIN LAYOUT
+=========================== */
+
+.gig-container{
+    max-width:1300px;
+    margin:50px auto;
+    padding:20px;
+    display:grid;
+    grid-template-columns:2fr 1fr;
+    gap:35px;
+}
+
+.gig-left{
+    background:#1b4332;
+    padding:25px;
+    border-radius:18px;
+    color:#fff;
+}
+
+.gig-right{
+    position:relative;
+}
+
+/* ===========================
+   IMAGE
+=========================== */
+
+.gig-image{
+    width:100%;
+    height:450px;
+    object-fit:cover;
+    border-radius:15px;
+    margin-bottom:20px;
+}
+
+/* ===========================
+   TITLE
+=========================== */
+
+.gig-left h1{
+    margin:10px 0;
+    font-size:34px;
+}
+
+/* ===========================
+   CATEGORY
+=========================== */
+
+.category{
+    display:inline-block;
+    background:#22c55e;
+    color:#fff;
+    padding:8px 16px;
+    border-radius:30px;
+    margin-bottom:20px;
+    font-size:14px;
+    font-weight:600;
+}
+
+/* ===========================
+   DESCRIPTION
+=========================== */
+
+.description{
+    margin-top:20px;
+    line-height:1.8;
+    color:#d8f3dc;
+    font-size:16px;
+}
+
+/* ===========================
+   ORDER CARD
+=========================== */
+
+.order-card{
+    background:#1b4332;
+    padding:25px;
+    border-radius:18px;
+    position:sticky;
+    top:20px;
+    color:white;
+    box-shadow:0 10px 30px rgba(0,0,0,.3);
+}
+
+.order-card h2{
+    font-size:42px;
+    color:#22c55e;
+    margin-bottom:20px;
+}
+
+.order-card p{
+    color:#ddd;
+    line-height:1.8;
+}
+
+.order-card strong{
+    color:#fff;
+}
+
+.order-card hr{
+    border:none;
+    border-top:1px solid rgba(255,255,255,.15);
+    margin:20px 0;
+}
+
+/* ===========================
+   BUTTONS
+=========================== */
+
+.order-btn,
+.wishlist-btn,
+.contact-btn{
+
+display:block;
+
+width:100%;
+
+padding:15px;
+
+margin-top:15px;
+
+border-radius:10px;
+
+text-align:center;
+
+text-decoration:none;
+
+font-weight:600;
+
+transition:.3s;
+
+}
+
+.order-btn{
+
+background:#22c55e;
+
+color:white;
+
+}
+
+.order-btn:hover{
+
+background:#16a34a;
+
+}
+
+.wishlist-btn{
+
+background:#ef4444;
+
+color:white;
+
+}
+
+.wishlist-btn:hover{
+
+background:#dc2626;
+
+}
+
+.contact-btn{
+
+background:#2563eb;
+
+color:white;
+
+}
+
+.contact-btn:hover{
+
+background:#1d4ed8;
+
+}
+
+
+.review-card{
+
+background:#24503d;
+
+padding:20px;
+
+border-radius:12px;
+
+margin-top:20px;
+
+}
+.review-title{
+
+margin-top:40px;
+margin-bottom:20px;
+font-size:28px;
+
+}
+.review-card h3{
+
+margin:0 0 10px;
+
+}
+
+.review-card p{
+
+color:#e7e7e7;
+
+line-height:1.7;
+
+}
+
+.seller-reply{
+
+background:#0f2d21;
+
+padding:15px;
+
+margin-top:15px;
+
+border-left:4px solid #22c55e;
+
+border-radius:8px;
+
+}
+
+.seller-reply strong{
+
+color:#22c55e;
+
+}
+
+
+
+@media(max-width:992px){
+
+.gig-container{
+
+grid-template-columns:1fr;
+
+}
+
+.order-card{
+
+position:static;
+
+margin-top:20px;
+
+}
+
+.gig-image{
+
+height:520px;
+box-shadow:0 10px 25px rgba(0,0,0,.4);
+
+}
+
+.gig-left h1{
+
+font-size:28px;
+
+}
+
+}
+
+@media(max-width:600px){
+
+.gig-container{
+
+padding:10px;
+
+}
+
+.gig-left{
+
+padding:18px;
+
+}
+
+.order-card{
+
+padding:18px;
+
+}
+
+.gig-image{
+
+height:220px;
+
+}
+
+
+.order-card h2{
+
+font-size:46px;
+color:#22c55e;
+margin-bottom:30px;
+text-align:center;
+
+
+}
+.label{
+
+color:#b5b5b5;
+font-size:14px;
+margin-bottom:6px;
+
+}
+
+.seller-box h3,
+.delivery-box h3{
+
+margin:0;
+font-size:22px;
+color:white;
+
+}
+.price-box{
+    text-align:center;
+    margin-bottom:25px;
+}
+
+.price-box h2{
+    font-size:48px;
+    color:#22c55e;
+    margin:0;
+}
+
+.price-box p{
+    color:#ccc;
+    margin-top:8px;
+}
+
+.seller-box,
+.delivery-box{
+    margin:20px 0;
+}
+
+.label{
+    color:#9ca3af;
+    font-size:14px;
+    margin-bottom:5px;
+}
+
+.seller-box h3,
+.delivery-box h3{
+    margin:0;
+    font-size:22px;
+    color:white;
+}
+
+.button-group{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+    margin-top:25px;
+}
+
+.order-btn,
+.wishlist-btn,
+.contact-btn{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    width:100%;
+    padding:15px;
+    border-radius:10px;
+    color:white;
+    text-decoration:none;
+    font-weight:600;
+    font-size:16px;
+}
+
+.order-btn{
+    background:#22c55e;
+}
+
+.order-btn:hover{
+    background:#16a34a;
+}
+
+.wishlist-btn{
+    background:#ef4444;
+}
+
+.wishlist-btn:hover{
+    background:#dc2626;
+}
+
+.contact-btn{
+    background:#2563eb;
+}
+
+.contact-btn:hover{
+    background:#1d4ed8;
+}
+}
